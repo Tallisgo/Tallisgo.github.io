@@ -11,7 +11,7 @@ categories: ["MLOps"]
 ```bash
 git init --bare myproject.git
 ```
-![](/images/posts/2a094928-1-18cba238.png)
+![](/images/posts/2a094928-1-fc8cd779.png)
 使用方式:
 ```bash
 mkdir /srv/git/
